@@ -11,4 +11,4 @@ gonna re-construct the packets on receiver side to show data transfer.
 add logistics
 add lost packet scenario
 
-in receiver side we are gonna use multiple threads to receive data from our arrays.
+in receiver side we are gonna use  thread to receive data from our arrays.
